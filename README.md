@@ -25,7 +25,7 @@ Signals are used in reactive programming to remove the need to manage updating i
 
 > A declarative programming model for updating based on changes to state.
 
-from _[What is Reactivity?](https://www.pzuraq.com/blog/what-is-reactivity)_.
+from _[What is Reactivity?](https://github.com/pzuraq/pzuraq.com/blob/0ff660ead0d61eb3b5ce8b6eb9d6bc955330a538/app/posts/2020-01-27-what-is-reactivity.mdx)_.
 
 #### Example - A VanillaJS Counter
 
